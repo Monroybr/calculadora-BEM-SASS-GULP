@@ -1,0 +1,18 @@
+{
+  "name": "calculadora-js-sass-bem",
+  "version": "1.0.0",
+  "description": "Calculadora con JavaScript, SASS y BEM",
+  "scripts": {
+    "build": "gulp build",
+    "watch": "gulp watch",
+    "sass": "gulp sass",
+    "sass:watch": "sass --watch scss/calculadora.scss:css/calculadora.css"
+  },
+  "devDependencies": {
+    "gulp": "^4.0.2",
+    "gulp-autoprefixer": "^8.0.0",
+    "gulp-sass": "^6.0.0",
+    "gulp-sourcemaps": "^3.0.0",
+    "sass": "^1.69.0"
+  }
+}

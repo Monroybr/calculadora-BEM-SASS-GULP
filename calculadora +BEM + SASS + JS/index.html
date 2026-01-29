@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora - JavaScript + SASS + BEM</title>
+    <link rel="stylesheet" href="build/css/calculadora.css">
+</head>
+<body>
+    <main class="main">
+    <div class="calculadora">
+        <div class="calculadora__display" id="display">0</div>
+        <div class="calculadora__keypad">
+            <button type="button" class="calculadora__btn calculadora__btn--clear" data-action="clear">C</button>
+            <button type="button" class="calculadora__btn calculadora__btn--operator" data-action="operator" data-value="%">%</button>
+            <button type="button" class="calculadora__btn calculadora__btn--operator" data-action="operator" data-value="/">/</button>
+            <button type="button" class="calculadora__btn calculadora__btn--operator calculadora__btn--delete" data-action="delete">⌫</button>
+
+            <button type="button" class="calculadora__btn calculadora__btn--number" data-action="number" data-value="7">7</button>
+            <button type="button" class="calculadora__btn calculadora__btn--number" data-action="number" data-value="8">8</button>
+            <button type="button" class="calculadora__btn calculadora__btn--number" data-action="number" data-value="9">9</button>
+            <button type="button" class="calculadora__btn calculadora__btn--operator" data-action="operator" data-value="*">×</button>
+
+            <button type="button" class="calculadora__btn calculadora__btn--number" data-action="number" data-value="4">4</button>
+            <button type="button" class="calculadora__btn calculadora__btn--number" data-action="number" data-value="5">5</button>
+            <button type="button" class="calculadora__btn calculadora__btn--number" data-action="number" data-value="6">6</button>
+            <button type="button" class="calculadora__btn calculadora__btn--operator" data-action="operator" data-value="-">−</button>
+
+            <button type="button" class="calculadora__btn calculadora__btn--number" data-action="number" data-value="1">1</button>
+            <button type="button" class="calculadora__btn calculadora__btn--number" data-action="number" data-value="2">2</button>
+            <button type="button" class="calculadora__btn calculadora__btn--number" data-action="number" data-value="3">3</button>
+            <button type="button" class="calculadora__btn calculadora__btn--operator" data-action="operator" data-value="+">+</button>
+
+            <button type="button" class="calculadora__btn calculadora__btn--number calculadora__btn--zero" data-action="number" data-value="0">0</button>
+            <button type="button" class="calculadora__btn calculadora__btn--number" data-action="decimal" data-value=".">.</button>
+            <button type="button" class="calculadora__btn calculadora__btn--equals" data-action="equals">=</button>
+        </div>
+    </div>
+    </main>
+    <footer class="footer">
+        <p class="footer__copy">Todos los derechos reservados - Liseth Monroy - 2026</p>
+    </footer>
+    <script src="js/calculadora.js"></script>
+
+</body>
+</html>

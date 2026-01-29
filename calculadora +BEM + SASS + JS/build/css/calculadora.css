@@ -1,0 +1,130 @@
+/* ============================================ */
+/* Calculadora - CSS compilado desde SASS + BEM */
+/* ============================================ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(135deg, #1e1b4b 0%, #4c1d95 50%, #581c87 100%);
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 1.5rem 1rem;
+}
+
+.calculadora {
+  background: #2d1b4e;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 32px rgba(93, 33, 182, 0.25);
+  width: 100%;
+  max-width: 320px;
+}
+
+.calculadora__display {
+  background: #3d2a6e;
+  color: #e8e0f0;
+  font-size: 2.25rem;
+  font-weight: 300;
+  text-align: right;
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  min-height: 3.5rem;
+  word-break: break-all;
+  overflow-x: auto;
+}
+
+.calculadora__keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+}
+
+.calculadora__btn {
+  border: none;
+  border-radius: 8px;
+  font-size: 1.25rem;
+  font-family: inherit;
+  cursor: pointer;
+  padding: 1rem;
+  transition: transform 0.1s ease, background-color 0.2s ease;
+}
+
+.calculadora__btn:active {
+  transform: scale(0.96);
+}
+
+.calculadora__btn--number {
+  background: #4a3570;
+  color: #e8e0f0;
+}
+
+.calculadora__btn--number:hover {
+  background: #6b4c9a;
+}
+
+.calculadora__btn--operator {
+  background: #7c3aed;
+  color: #fff;
+}
+
+.calculadora__btn--operator:hover {
+  background: #a78bfa;
+}
+
+.calculadora__btn--equals {
+  background: #9333ea;
+  color: #fff;
+}
+
+.calculadora__btn--equals:hover {
+  background: #c084fc;
+}
+
+.calculadora__btn--clear {
+  background: #5b21b6;
+  color: #fff;
+}
+
+.calculadora__btn--clear:hover {
+  background: #8b5cf6;
+}
+
+.calculadora__btn--zero {
+  grid-column: span 2;
+}
+
+.calculadora__btn--delete {
+  font-size: 1.1rem;
+}
+
+/* Footer */
+.footer {
+  margin-top: auto;
+  padding: 1.5rem 1rem;
+  text-align: center;
+}
+
+.footer__copy {
+  color: #e8e0f0;
+  font-size: 0.875rem;
+  font-weight: 300;
+  opacity: 0.9;
+}
